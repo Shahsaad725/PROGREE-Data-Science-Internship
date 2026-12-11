@@ -1,0 +1,38 @@
+SARIMA MODEL INTERPRETABILITY REPORT
+=============================================
+
+Selected model:
+SARIMA(1,0,1)x(1,0,1,7)
+
+Training observations: 1350
+Testing observations: 338
+
+Forecast performance:
+Metric        Value
+   MAE   374.826177
+  RMSE   591.273662
+  MAPE    17.088582
+   AIC 20781.445590
+
+Model parameters:
+Parameter   Coefficient
+    ar.L1      0.598982
+    ma.L1     -0.160128
+  ar.S.L7      1.001788
+  ma.S.L7     -0.970410
+   sigma2 606029.010979
+
+Average sales by weekday:
+Monday       2383.493776
+Tuesday      2408.991736
+Wednesday    2758.867220
+Thursday     2219.796680
+Friday       2403.630705
+Saturday     2322.962656
+Sunday       1026.796680
+
+Residual mean: 14.525706360702687
+Residual standard deviation: 453.7369126460782
+
+Interpretation:
+The model uses autoregressive and moving-average terms, together with weekly seasonal terms, to forecast sales. Model coefficients describe these relationships. Residual and forecast-error plots help identify patterns not captured by the model.

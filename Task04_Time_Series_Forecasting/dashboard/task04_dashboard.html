@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Task 04 Forecasting Interpretability Dashboard</title>
+<style>
+body{font-family:Arial;background:#f2f5f9;color:#172033;margin:0}
+main{max-width:1050px;margin:auto;padding:18px}
+header{background:#17365d;color:white;padding:22px;border-radius:12px}
+.card{background:white;padding:18px;margin:16px 0;border-radius:10px}
+img{width:100%;height:auto}h2{font-size:19px}
+.metric{display:inline-block;margin:12px 28px 12px 0}
+.metric b{display:block;font-size:24px}
+</style></head><body><main><header><h1>Time-Series Forecasting & Interpretability</h1>
+<p>Selected model: SARIMA(1,0,1) x (1,0,1,7)</p></header>
+<div class="card"><h2>Forecast metrics</h2>
+<div class="metric">MAE<b>374.83</b></div>
+<div class="metric">RMSE<b>591.27</b></div>
+<div class="metric">MAPE<b>17.09%</b></div>
+<p>MAPE excludes zero actual values. Forecast uses a fixed-origin test period.</p></div>
+<div class="card"><h2>Forecast with 95% confidence intervals</h2><img src="final_sarima_forecast_ci.png"></div>
+<div class="card"><h2>SHAP global importance</h2><img src="sarima_shap_global.png"></div>
+<div class="card"><h2>SHAP local explanation</h2><img src="sarima_shap_local.png"></div>
+<div class="card"><h2>Explanation scope</h2><p>SHAP explains the selected SARIMA model's next-day forecast by perturbing the seven most recent observed sales values. Contributions are in sales units and are predictive, not causal. Global importance is averaged across up to 12 recent forecast origins.</p>
+<p>SHAP status: SUCCESS — Explained next-day forecast=2722.3083; SHAP baseline=3152.9701</p></div></main></body></html>
